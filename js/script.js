@@ -13,7 +13,7 @@ submitBtn.addEventListener('click',()=> {
           massage.style.color ="green"
       }
       else{
-         massage.innerText ="salary is requred..!"
+         massage.innerText ="salary is requred upto 100K..!"
       }
       }
       else{
@@ -31,11 +31,12 @@ submitBtn.addEventListener('click',()=> {
       alert("please Enter all filed..!")
     }
     
+ 
+ 
+})
   genderInput.value ="";
   area.value ="";
   salaryInput.value ="";
-  massage.innerText ="";
-})
 
   
 
