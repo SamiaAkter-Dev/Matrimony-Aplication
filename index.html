@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Matrimony Application</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Background decorative soft blobs -->
+  <div class="bg-shape shape-1"></div>
+  <div class="bg-shape shape-2"></div>
+
+  <main class="card">
+    <div class="header">
+      <h1>Matrimony Application</h1>
+      <p>Enter your details to check eligibility</p>
+    </div>
+
+    <div class="input-group">
+      <input type="text" id="genderInput" placeholder=" " required />
+      <label for="genderInput">Gender (e.g., Male)</label>
+    </div>
+
+    <div class="input-group">
+      <input type="text" id="area" placeholder=" " required />
+      <label for="area">Area (e.g., Dhaka)</label>
+    </div>
+
+    <div class="input-group">
+      <input type="number" id="salaryInput" placeholder=" " required />
+      <label for="salaryInput">Monthly Salary (BDT)</label>
+    </div>
+
+    <p id="massage" class="status-msg"></p>
+
+    <button id="submitBtn" class="animated-btn" type="button">
+      <span>Submit Application</span>
+      <svg class="arrow" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M5 12h14"></path>
+        <path d="M12 5l7 7-7 7"></path>
+      </svg>
+    </button>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
